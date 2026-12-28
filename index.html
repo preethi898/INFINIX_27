@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFINIX '27 - College Event</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="logo">
+    <img src="images/logo.png" alt="College Logo">
+    INFINIX '27
+</div>
+
+    <ul class="nav-links"></ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#rules">Rules</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+<section id="home" class="hero">
+
+    <h1>INFINIX '27</h1>
+
+    <h2>Explore Technology. Experience Innovation.</h2>
+
+    <p>Welcome to VETIAS Arts and Science College</p>
+
+    <p>04 January 2027 | 10:00 AM – 3:00 PM</p>
+
+    <a href="#events" class="btn">Explore Events</a>
+
+</section>
+<!-- Countdown Timer -->
+<section class="countdown-section">
+    <h2>Event Starts In</h2>
+
+    <div class="countdown">
+        <div>
+            <h3 id="days">00</h3>
+            <p>Days</p>
+        </div>
+
+        <div>
+            <h3 id="hours">00</h3>
+            <p>Hours</p>
+        </div>
+
+        <div>
+            <h3 id="minutes">00</h3>
+            <p>Minutes</p>
+        </div>
+
+        <div>
+            <h3 id="seconds">00</h3>
+            <p>Seconds</p>
+        </div>
+    </div>
+</section>
+<section id="about" class="about">
+
+    <h2>About INFINIX '27</h2>
+
+    <p>
+        INFINIX '27 is a College Technical Symposium
+        organized by VETIAS Arts and Science College.
+        This event provides a platform for students
+        to explore technology, share ideas and showcase
+        their talents.
+    </p>
+
+</section>
+<div class="highlight-container">
+
+        <div class="highlight-box">
+            <h3>🤖 AI Technology</h3>
+            <p>Explore the world of Artificial Intelligence.</p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>⚙️ Robotics</h3>
+            <p>Discover the future of Robotics.</p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>💻 Innovation</h3>
+            <p>Experience new ideas and technologies.</p>
+        </div>
+
+    </div>
+
+</section>
+<section id="events" class="technical">
+
+    <h2>Technical Events</h2>
+
+<div class="event-container">
+
+    <div class="event-box" onclick="openPopup('Paper Presentation', 'Present your innovative ideas and technology concepts.')">
+        <h3>Paper Presentation</h3>
+        <p>Present your innovative ideas.</p>
+    </div>
+
+    <div class="event-box" onclick="openPopup('Code Debugging', 'Find and fix errors in the given program.')">
+        <h3>Code Debugging</h3>
+        <p>Find and correct coding errors.</p>
+    </div>
+
+    <div class="event-box" onclick="openPopup('Web Design Challenge', 'Create an attractive and creative website.')">
+        <h3>Web Design Challenge</h3>
+        <p>Showcase your web designing skills.</p>
+    </div>
+
+    <div class="event-box" onclick="openPopup('Quiz Competition', 'Test your knowledge through an exciting quiz.')">
+        <h3>Quiz Competition</h3>
+        <p>Test your technical knowledge.</p>
+    </div>
+
+    <div class="event-box" onclick="openPopup('AI Innovation', 'Showcase your creative ideas using Artificial Intelligence.')">
+        <h3>AI Innovation</h3>
+        <p>Explore creative AI ideas.</p>
+    </div>
+
+</div>
+
+</section>
+<!-- Event Details Popup -->
+
+<div id="eventPopup" class="event-popup">
+    <div class="popup-content">
+        <span class="close-popup" onclick="closePopup()">&times;</span>
+
+        <h2 id="popupTitle">Event Name</h2>
+
+        <p id="popupDescription">Event Details</p>
+    </div>
+</div>
+<section class="non-technical">
+
+    <h2>Non-Technical Events</h2>
+
+<div class="event-container">
+
+    <div class="event-box" onclick="openPopup('Photography', 'Capture beautiful moments and showcase your photography skills.')">
+        <h3>Photography</h3>
+        <p>Capture beautiful moments.</p>
+    </div>
+
+    <div class="event-box" onclick="openPopup('Connections', 'Find the connection between the given pictures and clues.')">
+        <h3>Connections</h3>
+        <p>Find the connection between clues.</p>
+    </div>
+
+    <div class="event-box" onclick="openPopup('Memory Game', 'Test your memory through an exciting challenge.')">
+        <h3>Memory Game</h3>
+        <p>Test your memory skills.</p>
+    </div>
+
+    <div class="event-box" onclick="openPopup('Fun Quiz', 'Enjoy an entertaining quiz with interesting questions.')">
+        <h3>Fun Quiz</h3>
+        <p>Enjoy an exciting quiz challenge.</p>
+    </div>
+
+</div>
+
+</section>
+<!-- Rules and Regulations -->
+
+<section class="rules-section" id="rules">
+
+    <h2>Rules & Regulations</h2>
+
+    <div class="rules-container">
+
+        <div class="rule-box">
+            <h3>01. Registration</h3>
+            <p>All participants must register before the event.</p>
+        </div>
+
+        <div class="rule-box">
+            <h3>02. Reporting Time</h3>
+            <p>Participants must arrive on time.</p>
+        </div>
+
+        <div class="rule-box">
+            <h3>03. Discipline</h3>
+            <p>Maintain discipline throughout the event.</p>
+        </div>
+
+        <div class="rule-box">
+            <h3>04. Participation</h3>
+            <p>Participants must follow the event instructions.</p>
+        </div>
+
+        <div class="rule-box">
+            <h3>05. Decision</h3>
+            <p>Judges' decisions will be final.</p>
+        </div>
+
+    </div>
+
+</section>
+<section class="schedule">
+
+    <h2>Event Schedule</h2>
+
+    <div class="schedule-container">
+
+        <div class="schedule-box">
+            <h3>10:00 AM</h3>
+            <p>Inauguration</p>
+        </div>
+
+        <div class="schedule-box">
+            <h3>11:00 AM</h3>
+            <p>Technical Events</p>
+        </div>
+
+        <div class="schedule-box">
+            <h3>01:00 PM</h3>
+            <p>Non-Technical Events</p>
+        </div>
+
+        <div class="schedule-box">
+            <h3>02:30 PM</h3>
+            <p>Prize Distribution</p>
+        </div>
+
+    </div>
+
+</section>
+<section class="guests">
+
+    <h2>Our Chief Guests</h2>
+
+    <div class="guest-container">
+
+        <div class="guest-box">
+            <h3>Mr. Nallaswamy</h3>
+            <p>Chief Guest</p>
+        </div>
+
+        <div class="guest-box">
+            <h3>Mr. Logesh Kumar</h3>
+            <p>Chief Guest</p>
+        </div>
+
+    </div>
+
+</section>
+<section class="registration">
+
+    <h2>Register for INFINIX '27</h2>
+
+    <p>Join us and showcase your talents!</p>
+
+    <form class="registration-form">
+
+        <input type="text" placeholder="Student Name" required>
+
+        <input type="text" placeholder="College Name" required>
+
+        <input type="email" placeholder="Email Address" required>
+
+        <input type="tel" placeholder="Mobile Number" required>
+
+        <select required>
+            <option value="">Select Event</option>
+            <option>Paper Presentation</option>
+            <option>Code Debugging</option>
+            <option>Web Design Challenge</option>
+            <option>Quiz Competition</option>
+            <option>AI Innovation</option>
+            <option>Photography</option>
+            <option>Connections</option>
+            <option>Memory Game</option>
+            <option>Fun Quiz</option>
+        </select>
+
+        <button type="submit">Submit Registration</button>
+
+    </form>
+
+</section>
+<section id="contact" class="contact">
+
+    <h2>Contact Us</h2>
+
+    <h3>VETIAS Arts and Science College</h3>
+
+    <p>College Address: Erode, Thindal</p>
+
+    <p>Email: Add your college email here</p>
+
+</section>
+<footer class="footer">
+
+    <p>© 2027 INFINIX '27 | VETIAS Arts and Science College</p>
+
+    <p>Explore Technology. Experience Innovation.</p>
+
+</footer>
+    <h1>INFINIX '27</h1>
+    <h2>Explore Technology. Experience Innovation.</h2>
+<script src="script.js"></script>
+</body>
+</html>
